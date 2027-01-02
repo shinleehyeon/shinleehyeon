@@ -43,14 +43,24 @@
 
 <h3><img src="assets/line.svg" width="120" height="1" align="absmiddle" alt=""/> Awards <img src="assets/line.svg" width="120" height="1" align="absmiddle" alt=""/></h3>
 
-<img src="assets/icons/sesac.png" width="28" height="28" align="absmiddle" alt=""/>&#160;SESAC 해커톤 서울경제진흥원 대표이사 장려상<br/>
-<img src="assets/icons/daangn.png" width="28" height="28" align="absmiddle" alt=""/>&#160;Daangn Builder's Camp 해커톤 우승 (1등)<br/>
-<img src="assets/icons/korea-gov.png" width="28" height="28" align="absmiddle" alt=""/>&#160;동행 해커톤 KOSAC 이사장상 (2등)<br/>
-<img src="assets/icons/sk.png" width="28" height="28" align="absmiddle" alt=""/>&#160;AppJam 미래산업 부문 최우수상 (1등)<br/>
-<img src="assets/icons/uslash-light.png#gh-light-mode-only" width="28" height="28" align="absmiddle" alt=""/><img src="assets/icons/uslash-dark.png#gh-dark-mode-only" width="28" height="28" align="absmiddle" alt=""/>&#160;U/THON 우수상 (2등)<br/>
-<img src="assets/icons/sunrin.png" width="28" height="28" align="absmiddle" alt=""/>&#160;제 11회 선린 해커톤 은상 (2등)<br/>
-<img src="assets/icons/sunrin.png" width="28" height="28" align="absmiddle" alt=""/>&#160;디지털 콘텐츠 개발 대회 생활 부문 금상 (1등)<br/>
-<img src="assets/icons/sunrin.png" width="28" height="28" align="absmiddle" alt=""/>&#160;제 12회 선린 해커톤 금상 (1등)
+<p>
+<img src="assets/icons/sunrin.png" width="28" height="28" align="absmiddle" alt=""/>&#160;<code>2026</code>&#160; 디지털 콘텐츠 개발 대회 생활 부문 금상 (1등)<br/>
+<img src="assets/icons/sunrin.png" width="28" height="28" align="absmiddle" alt=""/>&#160;<code>2026</code>&#160; 제12회 선린 해커톤 금상 (1등)<br/>
+<img src="assets/icons/sesac.png" width="28" height="28" align="absmiddle" alt=""/>&#160;<code>2026</code>&#160; SESAC 해커톤 서울경제진흥원 대표이사 장려상
+</p>
+
+<p>
+<img src="assets/icons/daangn.png" width="28" height="28" align="absmiddle" alt=""/>&#160;<code>2025</code>&#160; Daangn Builder's Camp 해커톤 우승 (1등)<br/>
+<img src="assets/icons/sunrin.png" width="28" height="28" align="absmiddle" alt=""/>&#160;<code>2025</code>&#160; 디지털 콘텐츠 개발 대회 생활 부문 금상 (1등)<br/>
+<img src="assets/icons/sunrin.png" width="28" height="28" align="absmiddle" alt=""/>&#160;<code>2025</code>&#160; 제11회 선린 해커톤 은상 (2등)<br/>
+<img src="assets/icons/uslash-light.png#gh-light-mode-only" width="28" height="28" align="absmiddle" alt=""/><img src="assets/icons/uslash-dark.png#gh-dark-mode-only" width="28" height="28" align="absmiddle" alt=""/>&#160;<code>2025</code>&#160; U/THON 우수상 (2등)<br/>
+<img src="assets/icons/sk.png" width="28" height="28" align="absmiddle" alt=""/>&#160;<code>2025</code>&#160; 제29회 AppJam 미래산업 부문 최우수상 (1등)
+</p>
+
+<p>
+<img src="assets/icons/korea-gov.png" width="28" height="28" align="absmiddle" alt=""/>&#160;<code>2024</code>&#160; 제1회 동행 해커톤 KOSAC 이사장상 (2등)<br/>
+<img src="assets/icons/sk.png" width="28" height="28" align="absmiddle" alt=""/>&#160;<code>2024</code>&#160; Smarteen App+ Challenge 가작상
+</p>
 
 
 <h3><img src="assets/line.svg" width="120" height="1" align="absmiddle" alt=""/>Experience <img src="assets/line.svg" width="120" height="1" align="absmiddle" alt=""/></h3>
